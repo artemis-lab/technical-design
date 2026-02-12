@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Source, temp, and backup files
+*.key
+*.odp
+*.pptx
+*.bak
+*.tmp

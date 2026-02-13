@@ -11,7 +11,7 @@ Thumbs.db
 
 # Source, temp, and backup files
 *.key
-*.odp
+*.odp*
 *.pptx
 *.bak
 *.tmp
